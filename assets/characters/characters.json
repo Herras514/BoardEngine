@@ -1,0 +1,66 @@
+[
+  {
+    "id": "gdf_haru",
+    "name": "Haru",
+    "sprites": [
+      0
+    ]
+  },
+  {
+    "id": "gdf_mokita",
+    "name": "Mokito",
+    "sprites": [
+      0
+    ]
+  },
+  {
+    "id": "gdf_micticiano",
+    "name": "Micticiano",
+    "sprites": [
+      0
+    ]
+  },
+  {
+    "id": "gdf_chuy",
+    "name": "Don Chuy",
+    "sprites": [
+      0
+    ]
+  },
+  {
+    "id": "gdf_herras",
+    "name": "Herras",
+    "sprites": [
+      0,1,2
+    ]
+  },
+  {
+    "id": "umg_civil",
+    "name": "Civil",
+    "sprites": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "umg_nigerberto",
+    "name": "Nigerberto",
+    "sprites": [
+      0
+    ]
+  },
+  {
+    "id": "prhk_zarkovic",
+    "name": "Milan Zarkovic",
+    "sprites": [
+      0,1,2
+    ]
+  },
+  {
+    "id": "ap_z3000",
+    "name": "Z3000",
+    "sprites": [
+      0
+    ]
+  }
+]

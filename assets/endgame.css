@@ -1,0 +1,26 @@
+*{box-sizing:border-box}body{margin:0;color:white;font-family:system-ui,sans-serif;background:repeating-linear-gradient(45deg,#fff1 0 1px,transparent 1px 9px),linear-gradient(120deg,#435cf6,#e52cd1 70%,#ff2191);min-height:100vh}body[data-page=victory]{overflow:hidden}.victory-word{position:absolute;font-size:clamp(100px,20vw,350px);font-weight:1000;line-height:.8;white-space:nowrap;letter-spacing:-.08em;color:white;text-shadow:12px 14px #ff5367;pointer-events:none;animation:slide 1s both}.word-0{top:-2%;left:0}.word-1{top:35%;right:-8%;opacity:.25;animation-name:slide-right}.word-2{bottom:0;left:10%;opacity:.35}.word-3{top:65%;right:0;opacity:.15;animation-name:slide-right}.winner-art{position:absolute;right:5%;top:8%;width:58%;height:84%;object-fit:contain;filter:drop-shadow(0 0 5px white);animation:art-in 1s .5s both}.front-word{bottom:-5%;right:-3%;animation:slide-right 1s .8s both;z-index:2}.winner-info{position:absolute;left:6%;top:30%;z-index:3;text-shadow:3px 3px #8e307d;animation:slide .7s .7s both}.winner-info h1{font-size:clamp(36px,6vw,100px);margin:0;color:#ffdd73;-webkit-text-stroke:2px white}.winner-info h2{font-size:clamp(24px,3vw,55px);margin:0}.crown{font-size:100px;color:#ffdb45;line-height:1}.continue,footer a{background:#ff167f;color:white;text-decoration:none;font-weight:900;border:3px solid white;border-radius:16px;padding:14px 38px;font-size:24px}.continue{position:fixed;bottom:5%;left:50%;transform:translateX(-50%);z-index:5;animation:appear .4s 1.5s both}.results{display:flex;gap:16px;overflow-x:auto;padding:18px 20px 110px;min-height:100vh;align-items:stretch}.result-card{flex:1 0 max(230px,calc((100vw - 100px)/4));max-width:420px;background:#fffaf0;color:#17151d;border-radius:20px;overflow:hidden;box-shadow:0 5px 15px #0005;text-align:center;border:4px solid var(--player)}.result-art{width:100%;height:40vh;object-fit:contain;background:linear-gradient(140deg,var(--player),#202035)}.player-name{background:#ff2189;color:white;margin:0;padding:12px;overflow-wrap:anywhere}.rank{font-size:clamp(65px,9vw,145px);font-weight:1000;color:var(--player);-webkit-text-stroke:2px #202020;line-height:1.2}.coins,.result-stars{font-size:32px;font-weight:900;margin:12px}.result-stars{color:var(--player);-webkit-text-stroke:1px #333}footer{position:fixed;bottom:0;left:0;right:0;display:flex;align-items:center;gap:15px;background:linear-gradient(90deg,#ff2588,#ff85b9);padding:8px 15px;font-size:clamp(16px,2vw,32px);font-weight:800}footer a{margin-left:auto}.map-preview{width:120px;height:65px;object-fit:cover}@keyframes slide{from{transform:translateX(-120vw)}to{transform:translateX(0)}}@keyframes slide-right{from{transform:translateX(120vw)}to{transform:translateX(0)}}@keyframes art-in{from{transform:translateX(70vw) scale(.8);opacity:0}to{transform:none;opacity:1}}@keyframes appear{from{opacity:0}to{opacity:1}}@media(prefers-reduced-motion:reduce){body:not([data-page=victory]) *{animation-duration:.01s!important;animation-delay:0s!important}}
+
+
+/* Victory choreography: background loop, top, bottom, then winner. */
+body[data-page=victory] main>*{animation:none;opacity:0}
+body[data-page=victory] .continue{animation:none;opacity:1;z-index:10}
+body[data-page=victory] .word-1{top:30%;right:auto;left:0;z-index:0;animation:victory-drift 11s linear infinite!important}
+body[data-page=victory] .word-3{top:61%;right:auto;left:0;z-index:0;animation:victory-drift 13s linear -6s infinite!important}
+body[data-page=victory].victory-playing .word-0{z-index:0;animation:slide 1.65s .15s both}
+body[data-page=victory] .word-2{display:none}
+body[data-page=victory].victory-playing .front-word{z-index:4;animation:slide-right 1.65s 2s both}
+body[data-page=victory].victory-playing .winner-art{z-index:1;animation:art-in 2s 3.9s both}
+body[data-page=victory].victory-playing .winner-info{z-index:5;animation:winner-info-in 1.7s 3.9s both}
+@keyframes victory-drift{0%{transform:translateX(-110%);opacity:0}15%{opacity:.22}75%{opacity:.22}100%{transform:translateX(110vw);opacity:0}}
+@keyframes winner-info-in{from{transform:translateX(-45vw);opacity:0}to{transform:none;opacity:1}}
+
+
+/* Main titles are HTML text. Explicit opacity in both animation endpoints. */
+body[data-page=victory] .word-0,body[data-page=victory] .front-word{font-size:clamp(48px,19vw,350px);line-height:1;letter-spacing:-.065em;left:0;right:0;width:100%;text-align:center;white-space:nowrap;pointer-events:none}
+body[data-page=victory] .word-0{top:0;bottom:auto}
+body[data-page=victory] .front-word{top:auto;bottom:0}
+body[data-page=victory].victory-playing .word-0{z-index:1;animation:victory-top-in 1.65s .15s both}
+body[data-page=victory].victory-playing .front-word{z-index:4;animation:victory-bottom-in 1.65s 2s both}
+body[data-page=victory].victory-playing .winner-art{z-index:2}
+@keyframes victory-top-in{from{transform:translateX(-110vw);opacity:1}to{transform:translateX(0);opacity:1}}
+@keyframes victory-bottom-in{from{transform:translateX(110vw);opacity:1}to{transform:translateX(0);opacity:1}}

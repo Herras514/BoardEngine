@@ -1,0 +1,25 @@
+/* Paper & Ink 1.2.5 — play-only polish. */
+body.paper-play .battle-top{top:12px}
+@media(max-width:700px){body.paper-play .battle-top{top:12px;max-width:calc(100vw - 190px);gap:4px;flex-wrap:wrap}.paper-play .battle-top strong{font-size:15px}.paper-play .battle-top button{font-size:11px;padding:5px}}
+@media(max-width:480px){body.paper-play .battle-top{top:12px;max-width:calc(100vw - 164px)}}
+body.paper-play #battleDialog:has(#leave:not([hidden])){width:min(520px,calc(100vw - 36px));padding:42px 24px 28px;text-align:center;max-height:85dvh;overflow:visible}
+#battleDialog:has(#leave:not([hidden])) #dialogText{font-size:clamp(18px,3vw,24px);font-weight:700;line-height:1.45;color:var(--ink);max-width:390px;margin:16px auto 26px;text-wrap:balance}
+#battleDialog #leave:not([hidden]),#battleDialog #closeDialog{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 22px;border:2px solid var(--ink);border-radius:24px;color:var(--ink);font-weight:800;text-decoration:none;box-shadow:var(--lift);margin:6px}
+#battleDialog #leave:not([hidden]){background:var(--green)}
+#battleDialog #closeDialog{background:var(--white)}
+#battleDialog #leave:hover,#battleDialog #closeDialog:hover{background:var(--gold)}
+#battleDialog #leave[hidden]{display:none!important}
+
+/* Paper & Ink 1.2.6 */
+body.paper-play .hand{bottom:36px}
+body.paper-play .battle-actions{right:20px;bottom:20px}
+#sceneControl{position:fixed;right:12px;top:64px;width:174px;z-index:97;background:var(--paper);color:var(--ink);border:2px solid var(--ink);border-radius:15px;box-shadow:var(--lift);padding:7px 10px;box-sizing:border-box}
+#sceneControl label{display:flex;justify-content:space-between;gap:4px;font-size:11px;font-weight:800}
+#sceneControl input{display:block;width:100%;margin:5px 0 0;accent-color:#b28ac9;cursor:pointer}
+@media(max-width:700px){#sceneControl{top:116px}body.paper-play .hand{bottom:20px}body.paper-play .battle-actions{right:12px;bottom:16px}}
+@media(max-width:480px){#sceneControl{width:140px}body.paper-play .hand{bottom:16px}body.paper-play .battle-actions{right:10px;bottom:12px}}
+
+/* Paper & Ink 1.2.7 */
+#sceneControl label{margin:0 0 4px}
+#sceneControl label[for="sceneBrightness"]{margin-top:9px}
+#sceneBrightness{accent-color:#e8c477!important}

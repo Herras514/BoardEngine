@@ -1,0 +1,1 @@
+V0.5.0 — servir por HTTP o HTTPS. Catálogos JSON en characters y maps. Cada personaje tiene 0.webp y variantes numéricas. Cada mapa tiene map.js, map.svg, preview.webp y background.webp. Mantener map.js y map.svg sincronizados. Agregar music/BGM_Battle_Map_Candy.ogg. Las salas v4 no se migran. Fondos provisionales originales. CSS propio sin CDN.

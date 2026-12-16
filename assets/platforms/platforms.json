@@ -1,0 +1,102 @@
+[
+  {
+    "id": "CHECKPOINT",
+    "name": "CheckPoint",
+    "image": "Platform_CHECKPOINT.webp"
+  },
+  {
+    "id": "DAMAGE",
+    "name": "Damage",
+    "image": "Platform_DAMAGE.webp"
+  },
+  {
+    "id": "FORTUNE",
+    "name": "Fortune",
+    "image": "Platform_FORTUNE.webp"
+  },
+  {
+    "id": "WINDFALL_HITS",
+    "name": "WindfallHits",
+    "image": "Platform_WINDFALL_HITS.webp"
+  },
+  {
+    "id": "CARD_BOUNCE",
+    "name": "CardBounce",
+    "image": "Platform_CARD_BOUNCE.webp"
+  },
+  {
+    "id": "HOSPITAL",
+    "name": "Hospital",
+    "image": "Platform_HOSPITAL.webp"
+  },
+  {
+    "id": "HASTE",
+    "name": "Haste",
+    "image": "Platform_HASTE.webp"
+  },
+  {
+    "id": "CANNON",
+    "name": "Cannon",
+    "image": "Platform_CANNON.webp"
+  },
+  {
+    "id": "GUESSING",
+    "name": "Guessing",
+    "image": "Platform_GUESSING.webp"
+  },
+  {
+    "id": "LOTTERY",
+    "name": "Lottery",
+    "image": "Platform_LOTTERY.webp"
+  },
+  {
+    "id": "EVENT",
+    "name": "Event",
+    "image": "Platform_EVENT.webp"
+  },
+  {
+    "id": "SHOP",
+    "name": "Shop",
+    "image": "Platform_SHOP.webp"
+  },
+  {
+    "id": "DIVINATION",
+    "name": "Divination",
+    "image": "Platform_DIVINATION.webp"
+  },
+  {
+    "id": "ASSAULT",
+    "name": "Assault",
+    "image": "Platform_ASSAULT.webp"
+  },
+  {
+    "id": "PORTAL",
+    "name": "Portal",
+    "image": "Platform_PORTAL.webp"
+  },
+  {
+    "id": "SPAWN_1",
+    "name": "Spawn 1",
+    "image": "Platform_SPAWN_1.webp"
+  },
+  {
+    "id": "SPAWN_2",
+    "name": "Spawn 2",
+    "image": "Platform_SPAWN_2.webp"
+  },
+  {
+    "id": "SPAWN_3",
+    "name": "Spawn 3",
+    "image": "Platform_SPAWN_3.webp"
+  },
+  {
+    "id": "SPAWN_4",
+    "name": "Spawn 4",
+    "image": "Platform_SPAWN_4.webp"
+  },
+  {
+    "id": "JUMP",
+    "name": "Jump",
+    "image": "Platform_JUMP.webp"
+  }
+]

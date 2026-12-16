@@ -1,0 +1,29 @@
+[
+  {
+    "id": "cross",
+    "name": "Cruce astral",
+    "modes": [
+      "smash-pvp"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 4
+  },
+    {
+    "id": "sakura",
+    "name": "Sakura Townlet",
+    "modes": [
+      "smash-pvp"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 4
+  },
+  {
+    "id": "pirate",
+    "name": "Subidas y Resbalones",
+    "modes": [
+      "roll-move"
+    ],
+    "minPlayers": 2,
+    "maxPlayers": 4
+  }
+]

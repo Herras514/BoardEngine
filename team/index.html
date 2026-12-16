@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Team</title>
+    <link rel="stylesheet" href="../assets/site.css?v=0.12.0">
+    <link rel="stylesheet" href="../assets/flow.css?v=0.12.0"><link rel="stylesheet" href="../assets/paper-ink.css?v=2">
+  </head>
+  <body class="page flow" style="background-image:url('./background.webp')">
+    <div class="page-back"><a class="back" href="../gamemode/">← Return</a></div>
+    <main class="flow-main">
+      <h1>Team</h1>
+      <div class="team-layout">
+        <section class="panel">
+          <h2>Select Map</h2>
+          <div id="maps" class="map-list"></div><img id="preview" class="map-preview">
+          <h2>Players</h2><select id="count"></select>
+        </section>
+        <section>
+          <h2>PLAYERS</h2>
+          <div id="slots"></div><button id="create" disabled>Start Game</button>
+          <p id="error"></p>
+        </section>
+      </div>
+    </main>
+    <script src="../assets/catalog.js?v=0.12.0"></script>
+    <script src="../assets/session.js?v=0.12.0"></script>
+    <script src="../assets/audio.js?v=midi2"></script>
+    <script>
+      if (!GameApi.user()) location.replace('../login/');
+      music('BGM_Home_Room');
+      const $ = id => document.getElementById(id),
+        mode = new URLSearchParams(location.search).get('mode') || 'smash-pvp';
+      let selected;
+
+      function slots() {
+        $('slots').replaceChildren(...Array.from({
+          length: +$('count').value
+        }, (_, i) => {
+          let d = document.createElement('div');
+          d.className = 'team-slot';
+          d.textContent = i ? 'P' + (i + 1) + ' · CPU' : 'P1 · ' + GameApi.user().name + ' · HOST';
+          return d
+        }))
+      }
+
+      function pick(m) {
+        selected = m;
+        $('preview').src = '../assets/maps/' + m.id + '/preview.webp';
+        $('count').replaceChildren(...Array.from({
+          length: m.maxPlayers - m.minPlayers + 1
+        }, (_, i) => new Option(i + m.minPlayers, i + m.minPlayers)));
+        $('count').value = m.maxPlayers;
+        slots();
+        $('create').disabled = false;
+        document.querySelectorAll('.map-choice').forEach(b => b.classList.toggle('active', b.dataset.id === m.id))
+      }
+      $('count').onchange = slots;
+      loadCatalog().then(() => {
+        const maps = MAPS.filter(m => m.modes.includes(mode));
+        for (const m of maps) {
+          let b = document.createElement('button');
+          b.className = 'map-choice';
+          b.dataset.id = m.id;
+          b.textContent = m.name;
+          b.style.backgroundImage = `linear-gradient(90deg,#111b,transparent),url('../assets/maps/${m.id}/banner.webp')`;
+          b.onclick = () => pick(m);
+          $('maps').append(b)
+        }
+        if (maps.length) pick(maps[0]);
+        else $('error').textContent = 'No hay mapas para esta modalidad.'
+      }).catch(e => $('error').textContent = e.message);
+      $('create').onclick = () => {
+        try {
+          const r = GameApi.createTeam(selected.id, mode, +$('count').value);
+          location.href = '../newgame/?room=' + r.id
+        } catch (e) {
+          $('error').textContent = e.message
+        }
+      };
+    </script>
+  <link rel="stylesheet" href="../assets/control-layout.css?v=2"></body>
+</html>

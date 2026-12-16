@@ -1,0 +1,20 @@
+/* Paper & Ink 1.2.3: shared controls */
+body #pageMusicControl{position:fixed!important;top:12px!important;left:auto!important;right:12px!important;bottom:auto!important;width:174px!important;height:44px!important;min-height:44px!important;margin:0!important;padding:5px 10px!important;display:inline-flex;align-items:center;justify-content:center;background:#fffdf8;color:#29252b;border:2px solid #29252b;border-radius:24px;box-shadow:0 3px 0 #29252b;font:800 13px/1.15 system-ui;text-align:center;z-index:99}
+body.menu-page .menu-back{left:12px;top:12px}
+body.paper-play #cameraModes{position:fixed;top:12px;left:auto;right:194px;max-width:calc(100vw - 24px);height:44px;box-sizing:border-box;z-index:98}
+
+body.paper-play .battle-top{top:68px;left:12px}
+body.paper-play .battle-roster{top:130px}
+body.paper-play #toggle{top:12px;left:50%;right:auto;transform:translateX(-50%);width:44px;height:44px;margin:0;z-index:99}
+body.paper-play #toggle[hidden]{display:none!important}
+body.paper-play #turn{top:66px;max-width:42%}
+body.paper-play #eventNotice{top:120px!important;max-width:42%;text-align:center}
+body.paper-play #log{position:static;max-height:180px;overflow:auto;white-space:pre-line;overflow-wrap:anywhere;color:#29252b;background:#fff8e9;border:2px solid #29252b;border-radius:14px;padding:8px 12px;font-size:12px;text-align:left}
+body.paper-play #log:empty,body.paper-play #eventNotice:empty{display:none}
+@media(max-width:1000px){body.paper-play #toggle{top:65px}body.paper-play #turn{top:116px}body.paper-play #eventNotice{top:165px!important}body.paper-play .battle-roster{top:130px}}
+@media(max-width:480px){body #pageMusicControl{width:140px!important;font-size:11px}body.menu-page .menu-back{left:12px}body.paper-play #cameraModes{top:65px;right:12px;left:auto}body.paper-play .battle-top{top:116px}body.paper-play .battle-roster{top:175px}body.paper-play #turn{top:165px}body.paper-play #eventNotice{top:215px!important}}
+
+body.paper-play aside{z-index:110}
+@media(max-width:700px){body.paper-play #cameraModes{top:65px;right:12px;left:auto}body.paper-play #toggle{top:116px}body.paper-play #turn{top:166px}body.paper-play #eventNotice{top:215px!important}}
+
+body #pageMusicControl{padding:0!important;gap:0;overflow:hidden;z-index:120!important}#pageMusicControl button{background:transparent!important;color:#29252b!important;border:0!important;box-shadow:none!important;margin:0!important;padding:0 5px!important;min-width:0!important;height:100%;font:inherit!important;border-radius:0!important;cursor:pointer}#pageMusicControl .music-label{flex:1}#pageMusicControl .music-settings{flex:0 0 36px;border-left:2px solid #29252b!important;font-size:20px!important}#musicVolumePanel{position:fixed;right:12px;top:64px;z-index:121;background:#fffdf8;color:#29252b;border:2px solid #29252b;border-radius:14px;box-shadow:0 3px #29252b;padding:12px;width:220px;font:700 13px system-ui}#musicVolumePanel[hidden]{display:none!important}#musicVolumePanel input{display:block;width:100%;padding:0;margin:8px 0 0;accent-color:#a68bd6}#musicVolumePanel output{float:right}

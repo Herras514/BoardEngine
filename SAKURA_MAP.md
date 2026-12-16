@@ -1,0 +1,1 @@
+Sakura Townlet: 81 nodes, 48 outer + 24 inner + 9 cross. Four bidirectional jump pairs, no ordinary edges between loops. Jump only on landing, no recursive visit. Existing legacy saves retain their original graph; create a new room to use the new board. Decorative sprites are independent and depth-sorted. No server changes.
